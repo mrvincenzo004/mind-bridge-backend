@@ -1,0 +1,8 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Django settings
+mindbridge/settings.py
